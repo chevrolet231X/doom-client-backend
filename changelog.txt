@@ -1,0 +1,2 @@
+DOOM Client 1.0.0
+- Initial DOOM Client release.

@@ -1,0 +1,5 @@
+[
+  {"question": "What is DOOM Client?", "answer": "DOOM Client is a SA-MP mobile client for GTA: San Andreas 2.10 data."},
+  {"question": "Lite or Full game files?", "answer": "Lite is a smaller download with reduced assets. Full contains the complete game data."},
+  {"question": "Where are game files stored?", "answer": "In the app external files directory, downloaded as data packs on first launch."}
+]

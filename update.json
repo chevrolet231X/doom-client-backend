@@ -4,7 +4,7 @@
   "samp_list_url": "https://raw.githubusercontent.com/james-smp/sa-mobile-2.10-files/main/samp_list.json",
   "full_list_url": "https://raw.githubusercontent.com/james-smp/sa-mobile-2.10-files/main/full_list.json",
   "lite_list_url": "https://raw.githubusercontent.com/james-smp/sa-mobile-2.10-files/main/lite_list.json",
-  "packs_list_url": "https://raw.githubusercontent.com/james-smp/sa-mobile-2.10-files/main/game-packs.json",
+  "packs_list_url": "https://raw.githubusercontent.com/chevrolet231X/doom-client-backend/main/game-packs.json",
   "app_status": true,
   "app_testers": []
 }

@@ -1,0 +1,5372 @@
+{
+ "schema": 1,
+ "release": "eastside-data-v10",
+ "full": [
+  {
+   "name": "files.zip",
+   "url": "https://github.com/aruliazmi/eastside-client-release/releases/download/data-v10/files.zip",
+   "size": 1368449175,
+   "files": [
+    {
+     "path": "files/CINFO.BIN",
+     "size": 565180,
+     "gpu": "all"
+    },
+    {
+     "path": "files/GTASAsf10.b",
+     "size": 202752,
+     "gpu": "all"
+    },
+    {
+     "path": "files/gta_sa.set",
+     "size": 171,
+     "gpu": "all"
+    },
+    {
+     "path": "files/scache_small.txt",
+     "size": 1010,
+     "gpu": "all"
+    },
+    {
+     "path": "files/scache_small_low.txt",
+     "size": 943,
+     "gpu": "all"
+    },
+    {
+     "path": "files/stream.ini",
+     "size": 197,
+     "gpu": "all"
+    },
+    {
+     "path": "files/version.txt",
+     "size": 234,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass0_0.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass0_0m.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass0_1.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass0_1m.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass0_2.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass0_2m.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass0_3.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass0_3m.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass1_0.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass1_0m.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass1_1.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass1_1m.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass1_2.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass1_2m.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass1_3.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass1_3m.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/JapaneseFont.met",
+     "size": 45171,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/JapaneseFont.png",
+     "size": 187721,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/RussianFont.met",
+     "size": 4279,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/RussianFont.png",
+     "size": 38743,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/font1.bmp",
+     "size": 263224,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/font1m.bmp",
+     "size": 131180,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/font2.bmp",
+     "size": 263224,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/font2m.bmp",
+     "size": 131188,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/koreanfont.met",
+     "size": 28570,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/koreanfont.png",
+     "size": 139103,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/buttons/down.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/buttons/downa.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/buttons/left.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/buttons/lefta.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/buttons/right.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/buttons/righta.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/buttons/up.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/buttons/upa.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/hud/radardisc.bmp",
+     "size": 2112,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/hud/radardisca.bmp",
+     "size": 2166,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/hud/skipicon.bmp",
+     "size": 17462,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/hud/skipicona.bmp",
+     "size": 17462,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/arrow.bmp",
+     "size": 4212,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/arrowa.bmp",
+     "size": 4212,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/back2.bmp",
+     "size": 263220,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/back3.bmp",
+     "size": 263220,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/back4.bmp",
+     "size": 263220,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/back5.bmp",
+     "size": 263220,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/back6.bmp",
+     "size": 263220,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/back7.bmp",
+     "size": 262968,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/back8.bmp",
+     "size": 132148,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/crosshair.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/crosshaira.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/map.bmp",
+     "size": 263222,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/mouse.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/mousea.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_bounce.bmp",
+     "size": 8308,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_csr.bmp",
+     "size": 8308,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_kdst.bmp",
+     "size": 8312,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_kjah.bmp",
+     "size": 16956,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_krose.bmp",
+     "size": 8312,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_mastersounds.bmp",
+     "size": 8308,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_playback.bmp",
+     "size": 8308,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_radiox.bmp",
+     "size": 8308,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_rls.bmp",
+     "size": 8312,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_sfur.bmp",
+     "size": 8312,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_tplayer.bmp",
+     "size": 8304,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_wctr.bmp",
+     "size": 8304,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/SAMPCOL.img",
+     "size": 4253696,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene.img",
+     "size": 16029696,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3.img",
+     "size": 283521024,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int.img",
+     "size": 44836864,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/player.img",
+     "size": 16412672,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp.img",
+     "size": 66621440,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.dxt.dat",
+     "size": 185311596,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.dxt.tmb",
+     "size": 525340,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.dxt.toc",
+     "size": 49784,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.etc.dat",
+     "size": 185725552,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.etc.tmb",
+     "size": 575452,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.etc.toc",
+     "size": 49784,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.pvr.dat",
+     "size": 115205762,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.pvr.tmb",
+     "size": 794396,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.pvr.toc",
+     "size": 49784,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.txt",
+     "size": 792665,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.unc.tmb",
+     "size": 1457212,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/player/player.dxt.dat",
+     "size": 6569414,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/player/player.dxt.tmb",
+     "size": 6940,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/player/player.dxt.toc",
+     "size": 1580,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/player/player.pvr.dat",
+     "size": 6569414,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/player/player.pvr.tmb",
+     "size": 6940,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/player/player.pvr.toc",
+     "size": 1580,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/player/player.txt",
+     "size": 27810,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.dxt.dat",
+     "size": 48496978,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.dxt.tmb",
+     "size": 125994,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.dxt.toc",
+     "size": 10168,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.etc.dat",
+     "size": 48441188,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.etc.tmb",
+     "size": 141674,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.etc.toc",
+     "size": 10168,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.pvr.dat",
+     "size": 29595400,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.pvr.tmb",
+     "size": 188330,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.pvr.toc",
+     "size": 10168,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.txt",
+     "size": 159541,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.unc.tmb",
+     "size": 352202,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/playerhi/playerhi.pvr.dat",
+     "size": 27658902,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/playerhi/playerhi.pvr.tmb",
+     "size": 6940,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/playerhi/playerhi.pvr.toc",
+     "size": 1580,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/playerhi/playerhi.txt",
+     "size": 28087,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.dxt.dat",
+     "size": 7267946,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.dxt.tmb",
+     "size": 3940,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.dxt.toc",
+     "size": 792,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.etc.dat",
+     "size": 8712314,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.etc.tmb",
+     "size": 3940,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.etc.toc",
+     "size": 792,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.pvr.dat",
+     "size": 8712314,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.pvr.tmb",
+     "size": 3940,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.pvr.toc",
+     "size": 792,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.txt",
+     "size": 14502,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.unc.tmb",
+     "size": 3940,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.dxt.dat",
+     "size": 5731070,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.dxt.tmb",
+     "size": 19440,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.dxt.toc",
+     "size": 1628,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.etc.dat",
+     "size": 5482370,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.etc.tmb",
+     "size": 20784,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.etc.toc",
+     "size": 1628,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.pvr.dat",
+     "size": 3614492,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.pvr.tmb",
+     "size": 30608,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.pvr.toc",
+     "size": 1628,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.txt",
+     "size": 24626,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.unc.tmb",
+     "size": 56304,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.dxt.dat",
+     "size": 7799478,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.dxt.tmb",
+     "size": 860,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.dxt.toc",
+     "size": 176,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.etc.dat",
+     "size": 10822324,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.etc.tmb",
+     "size": 860,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.etc.toc",
+     "size": 176,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.pvr.dat",
+     "size": 10822324,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.pvr.tmb",
+     "size": 860,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.pvr.toc",
+     "size": 176,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.txt",
+     "size": 3342,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.unc.tmb",
+     "size": 860,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.360.dat",
+     "size": 7625578,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.360.tmb",
+     "size": 31028,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.360.toc",
+     "size": 2376,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.dxt.dat",
+     "size": 7625578,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.dxt.tmb",
+     "size": 31028,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.dxt.toc",
+     "size": 2376,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.etc.dat",
+     "size": 9422056,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.etc.tmb",
+     "size": 49460,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.etc.toc",
+     "size": 2376,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.pvr.dat",
+     "size": 7716880,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.pvr.tmb",
+     "size": 25204,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.pvr.toc",
+     "size": 2376,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.txt",
+     "size": 43193,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.unc.tmb",
+     "size": 59636,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.dxt.dat",
+     "size": 22144848,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.dxt.tmb",
+     "size": 21376,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.dxt.toc",
+     "size": 6176,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.etc.dat",
+     "size": 33279656,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.etc.tmb",
+     "size": 21376,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.etc.toc",
+     "size": 6176,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.pvr.dat",
+     "size": 13894248,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.pvr.tmb",
+     "size": 21376,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.pvr.toc",
+     "size": 6176,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.txt",
+     "size": 89582,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.unc.dat",
+     "size": 33150952,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.unc.tmb",
+     "size": 22528,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.unc.toc",
+     "size": 6156,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/360Default1280x720.cfg",
+     "size": 10898,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/360Default960x720.cfg",
+     "size": 10888,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/ShopUVs.dat",
+     "size": 30509,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/TouchDefaultPhone3x2.cfg",
+     "size": 10912,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/TouchDefaultPhoneWidescreen.cfg",
+     "size": 10924,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/TouchDefaultTablet4x3.cfg",
+     "size": 10926,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/TouchDefaultTabletWidescreen.cfg",
+     "size": 10923,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/animgrp.dat",
+     "size": 3096,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/ar_stats.dat",
+     "size": 3593,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/carcols.dat",
+     "size": 15361,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/cargrp.dat",
+     "size": 3963,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/carmods.dat",
+     "size": 9110,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/clothes.dat",
+     "size": 5317,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/colorcycle.dat",
+     "size": 14351,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/default.dat",
+     "size": 577,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/default.ide",
+     "size": 4679,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/fonts.dat",
+     "size": 3576,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/furnitur.dat",
+     "size": 16480,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/gridref.dat",
+     "size": 1498,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/gta.dat",
+     "size": 3776,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/handling.cfg",
+     "size": 64532,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/info.zon",
+     "size": 28139,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/map.zon",
+     "size": 436,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/melee.dat",
+     "size": 6306,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/object.dat",
+     "size": 126118,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/ped.dat",
+     "size": 1276,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/pedgrp.dat",
+     "size": 5792,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/peds.ide",
+     "size": 33401,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/pedstats.dat",
+     "size": 3604,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/plants.dat",
+     "size": 9887,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/popcycle.dat",
+     "size": 127108,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/procobj.dat",
+     "size": 10019,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/shopping.dat",
+     "size": 46875,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/statdisp.dat",
+     "size": 7292,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/surface.dat",
+     "size": 576,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/surfaud.dat",
+     "size": 6530,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/surfinfo.dat",
+     "size": 28106,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/timecyc.dat",
+     "size": 35085,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/txdcut.ide",
+     "size": 478,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/vehicles.ide",
+     "size": 21093,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/water.dat",
+     "size": 70099,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/water1.dat",
+     "size": 60063,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/weapon.dat",
+     "size": 11602,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/PedEvent.txt",
+     "size": 1298,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/Cop.ped",
+     "size": 4908,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/Fireman.ped",
+     "size": 4435,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/GangMbr.ped",
+     "size": 6194,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/Indoors.ped",
+     "size": 2809,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/MISSION.grp",
+     "size": 2758,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/RANDOM.grp",
+     "size": 4623,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/RANDOM.ped",
+     "size": 4142,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/RANDOM2.grp",
+     "size": 4623,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/R_Norm.ped",
+     "size": 6450,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/R_Tough.ped",
+     "size": 6378,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/R_Weak.ped",
+     "size": 6289,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/m_empty.ped",
+     "size": 982,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/m_norm.ped",
+     "size": 4142,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/m_plyr.ped",
+     "size": 2000,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/m_steal.ped",
+     "size": 3663,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/m_tough.ped",
+     "size": 3980,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/m_weak.ped",
+     "size": 4062,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/script/mainV1.scm",
+     "size": 3169778,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/script/mainv1.scv",
+     "size": 57457,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/script/scriptv1.img",
+     "size": 561152,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/Audiozon.ipl",
+     "size": 10802,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/cull.ipl",
+     "size": 104318,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/occlu.ipl",
+     "size": 1012,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/occluLA.ipl",
+     "size": 35956,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/occluint.ipl",
+     "size": 2338,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/occlusf.ipl",
+     "size": 16114,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/occluveg.ipl",
+     "size": 17944,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/paths.ipl",
+     "size": 2658607,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/paths2.ipl",
+     "size": 2292241,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/paths3.ipl",
+     "size": 2428066,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/paths4.ipl",
+     "size": 253014,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/paths5.ipl",
+     "size": 457678,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/tunnels.ipl",
+     "size": 3230,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/txd.ide",
+     "size": 306,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAe.ide",
+     "size": 12249,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAe.ipl",
+     "size": 27328,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAe2.ide",
+     "size": 21907,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAe2.ipl",
+     "size": 33651,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAhills.ide",
+     "size": 10601,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAhills.ipl",
+     "size": 34506,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAn.ide",
+     "size": 11107,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAn.ipl",
+     "size": 14264,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAn2.ide",
+     "size": 9565,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAn2.ipl",
+     "size": 13185,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAs.ide",
+     "size": 12575,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAs.ipl",
+     "size": 22414,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAs2.ide",
+     "size": 12364,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAs2.ipl",
+     "size": 38441,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAw.ide",
+     "size": 9412,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAw.ipl",
+     "size": 15105,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAw2.ide",
+     "size": 11060,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAw2.ipl",
+     "size": 18232,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAxref.ide",
+     "size": 10477,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LaWn.ide",
+     "size": 13092,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LaWn.ipl",
+     "size": 24330,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFSe.ide",
+     "size": 30227,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFSe.ipl",
+     "size": 53359,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFe.ide",
+     "size": 16224,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFe.ipl",
+     "size": 26707,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFn.ide",
+     "size": 11219,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFn.ipl",
+     "size": 26201,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFs.ide",
+     "size": 18948,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFs.ipl",
+     "size": 37969,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFw.ide",
+     "size": 16473,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFw.ipl",
+     "size": 29247,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFxref.ide",
+     "size": 4631,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/generic/barriers.ide",
+     "size": 1437,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/generic/dynamic.ide",
+     "size": 4611,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/generic/dynamic2.ide",
+     "size": 10510,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/generic/multiobj.ide",
+     "size": 5020,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/generic/procobj.ide",
+     "size": 4755,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/generic/vegepart.ide",
+     "size": 8062,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAe.ide",
+     "size": 12249,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAe.ipl",
+     "size": 27328,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAe2.ide",
+     "size": 21907,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAe2.ipl",
+     "size": 33651,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAhills.ide",
+     "size": 10601,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAhills.ipl",
+     "size": 34506,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAn.ide",
+     "size": 11107,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAn.ipl",
+     "size": 14264,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAn2.ide",
+     "size": 9565,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAn2.ipl",
+     "size": 13185,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAs.ide",
+     "size": 12575,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAs.ipl",
+     "size": 22414,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAs2.ide",
+     "size": 12364,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAs2.ipl",
+     "size": 38441,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAw.ide",
+     "size": 9412,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAw.ipl",
+     "size": 15105,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAw2.ide",
+     "size": 11060,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAw2.ipl",
+     "size": 18232,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAxref.ide",
+     "size": 10477,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LaWn.ide",
+     "size": 13092,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LaWn.ipl",
+     "size": 24330,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/veh_mods/veh_mods.ide",
+     "size": 7323,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/vegas/VegasN.ide",
+     "size": 23715,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/vegas/VegasS.ide",
+     "size": 18656,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/vegas/VegasW.ide",
+     "size": 25456,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/vegas/vegasE.ide",
+     "size": 35542,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/vegas/vegasE.ipl",
+     "size": 61084,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/vegas/vegasN.ipl",
+     "size": 36651,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/vegas/vegasS.ipl",
+     "size": 30343,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/vegas/vegasW.ipl",
+     "size": 49867,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/vegas/vegaxref.ide",
+     "size": 5751,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/vegas/vegaxref.ipl",
+     "size": 3661,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/leveldes/leveldes.ide",
+     "size": 360,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/leveldes/leveldes.ipl",
+     "size": 165,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/leveldes/levelmap.ide",
+     "size": 3194,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/leveldes/levelmap.ipl",
+     "size": 4675,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/leveldes/levelxre.ide",
+     "size": 9897,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/leveldes/seabed.ide",
+     "size": 12039,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/leveldes/seabed.ipl",
+     "size": 23342,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_int1.ide",
+     "size": 2747,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_int1.ipl",
+     "size": 21074,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_int2.ide",
+     "size": 10941,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_int2.ipl",
+     "size": 1683,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_int3.ide",
+     "size": 3252,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_int3.ipl",
+     "size": 2091,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_int4.ide",
+     "size": 2323,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_int4.ipl",
+     "size": 1185,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_int5.ide",
+     "size": 4682,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_int5.ipl",
+     "size": 2988,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_intb.ide",
+     "size": 5459,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_intb.ipl",
+     "size": 1626,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/int_LA.ide",
+     "size": 6004,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/int_LA.ipl",
+     "size": 1312,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/int_SF.ide",
+     "size": 1260,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/int_SF.ipl",
+     "size": 1334,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/int_cont.ide",
+     "size": 385,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/int_cont.ipl",
+     "size": 910,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/int_veg.ide",
+     "size": 4684,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/int_veg.ipl",
+     "size": 5299,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/propext.ide",
+     "size": 2340,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/props.ide",
+     "size": 26326,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/props2.ide",
+     "size": 21174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/savehous.ide",
+     "size": 1724,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/savehous.ipl",
+     "size": 2959,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/stadint.ide",
+     "size": 2851,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/stadint.ipl",
+     "size": 6299,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/countn2.ide",
+     "size": 35439,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/countn2.ipl",
+     "size": 41665,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/countryN.ide",
+     "size": 11308,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/countryN.ipl",
+     "size": 14407,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/countryS.ide",
+     "size": 18450,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/countryS.ipl",
+     "size": 33835,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/countryW.ide",
+     "size": 19704,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/countrye.ide",
+     "size": 34529,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/countrye.ipl",
+     "size": 49301,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/countryw.ipl",
+     "size": 35057,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/counxref.ide",
+     "size": 8494,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFSe.ide",
+     "size": 30227,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFSe.ipl",
+     "size": 53359,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFe.ide",
+     "size": 16224,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFe.ipl",
+     "size": 26707,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFn.ide",
+     "size": 11219,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFn.ipl",
+     "size": 26201,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFs.ide",
+     "size": 18948,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFs.ipl",
+     "size": 37969,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFw.ide",
+     "size": 16473,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFw.ipl",
+     "size": 29247,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFxref.ide",
+     "size": 4631,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/paths/ROADBLOX.DAT",
+     "size": 1304,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/paths/carrec.img",
+     "size": 2357248,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/paths/roadblox.dat",
+     "size": 1304,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/paths/tracks.dat",
+     "size": 25474,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/paths/tracks2.dat",
+     "size": 1892,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/paths/tracks3.dat",
+     "size": 8328,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/paths/tracks4.dat",
+     "size": 18347,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/PedEvent.txt",
+     "size": 1298,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/Cop.ped",
+     "size": 4908,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/Fireman.ped",
+     "size": 4435,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/GangMbr.ped",
+     "size": 6194,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/Indoors.ped",
+     "size": 2809,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/MISSION.grp",
+     "size": 2758,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/RANDOM.grp",
+     "size": 4623,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/RANDOM.ped",
+     "size": 4142,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/RANDOM2.grp",
+     "size": 4623,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/R_Norm.ped",
+     "size": 6450,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/R_Tough.ped",
+     "size": 6378,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/R_Weak.ped",
+     "size": 6289,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/m_empty.ped",
+     "size": 982,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/m_norm.ped",
+     "size": 4142,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/m_plyr.ped",
+     "size": 2000,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/m_steal.ped",
+     "size": 3663,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/m_tough.ped",
+     "size": 3980,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/m_weak.ped",
+     "size": 4062,
+     "gpu": "all"
+    },
+    {
+     "path": "files/anim/anim.img",
+     "size": 10942464,
+     "gpu": "all"
+    },
+    {
+     "path": "files/anim/ped.ifp",
+     "size": 1433248,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/Geometria-Bold.ttf",
+     "size": 129796,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/Geometria-Medium.ttf",
+     "size": 131496,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/arial-b.ttf",
+     "size": 199764,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/arial.ttf",
+     "size": 367112,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/arial1.ttf",
+     "size": 367112,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/arial_bold.ttf",
+     "size": 352224,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/flame_speed.ttf",
+     "size": 261732,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/georgia.ttf",
+     "size": 219712,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/gtaweap3.ttf",
+     "size": 104004,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/impact.ttf",
+     "size": 206784,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/palatino_linotype.ttf",
+     "size": 489884,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/panton-bold.otf",
+     "size": 148840,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/quartz_ms.ttf",
+     "size": 51032,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/sampaux3.ttf",
+     "size": 11544,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/sampaux3.ttfg",
+     "size": 11544,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/segoe_print.ttf",
+     "size": 172448,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/segoe_script.ttf",
+     "size": 620204,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/tahoma.ttf",
+     "size": 939280,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/webdings.ttf",
+     "size": 120560,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/wingding.ttf",
+     "size": 82180,
+     "gpu": "all"
+    },
+    {
+     "path": "files/text/american.alp",
+     "size": 149161,
+     "gpu": "all"
+    },
+    {
+     "path": "files/text/american.gxt",
+     "size": 1339460,
+     "gpu": "all"
+    },
+    {
+     "path": "files/text/french.alp",
+     "size": 149071,
+     "gpu": "all"
+    },
+    {
+     "path": "files/text/german.alp",
+     "size": 149071,
+     "gpu": "all"
+    },
+    {
+     "path": "files/text/italian.alp",
+     "size": 149071,
+     "gpu": "all"
+    },
+    {
+     "path": "files/text/japanese.alp",
+     "size": 147587,
+     "gpu": "all"
+    },
+    {
+     "path": "files/text/russian.alp",
+     "size": 147587,
+     "gpu": "all"
+    },
+    {
+     "path": "files/text/spanish.alp",
+     "size": 149071,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/FEET.osw",
+     "size": 138118,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/FEET.osw.idx",
+     "size": 1220,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/GENRL.osw",
+     "size": 11808080,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/GENRL.osw.idx",
+     "size": 21316,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/PAIN_A.osw",
+     "size": 3247335,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/PAIN_A.osw.idx",
+     "size": 12836,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SCRIPT.osw",
+     "size": 99239609,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SCRIPT.osw.idx",
+     "size": 219236,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SPC_EA.osw",
+     "size": 40734626,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SPC_EA.osw.idx",
+     "size": 116644,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SPC_FA.osw",
+     "size": 35259227,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SPC_FA.osw.idx",
+     "size": 87716,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SPC_GA.osw",
+     "size": 358311715,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SPC_GA.osw.idx",
+     "size": 999492,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SPC_NA.osw",
+     "size": 139343191,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SPC_NA.osw.idx",
+     "size": 394340,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SPC_PA.osw",
+     "size": 45319767,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SPC_PA.osw.idx",
+     "size": 131460,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/STREAMS/AMBIENCE.osw",
+     "size": 22719112,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/STREAMS/AMBIENCE.osw.idx",
+     "size": 924,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/CONFIG/AudioEventHistory.txt",
+     "size": 114056,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/CONFIG/BankLkup.dat",
+     "size": 8520,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/CONFIG/BankSlot.dat",
+     "size": 216902,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/CONFIG/EventVol.dat",
+     "size": 45402,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/CONFIG/PakFiles.dat",
+     "size": 468,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/CONFIG/SOUNDINF.DAT",
+     "size": 746760,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/CONFIG/StrmPaks.dat",
+     "size": 272,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/CONFIG/TRKHEAD.DAT",
+     "size": 15506696,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/CONFIG/TrakLkup.dat",
+     "size": 23064,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/config/AudioEventHistory.txt",
+     "size": 114056,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/config/BankLkup.dat",
+     "size": 8520,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/config/BankSlot.dat",
+     "size": 216902,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/config/EventVol.dat",
+     "size": 45402,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/config/PakFiles.dat",
+     "size": 468,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/config/SOUNDINF.DAT",
+     "size": 746760,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/config/StrmPaks.dat",
+     "size": 272,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/config/TRKHEAD.DAT",
+     "size": 15506696,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/config/TrakLkup.dat",
+     "size": 23064,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/SAMP.ide",
+     "size": 89473,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/TIMECYC.DAT",
+     "size": 35085,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/WEAPON.dat",
+     "size": 11585,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/favorites.json",
+     "size": 73,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/gta.dat",
+     "size": 3789,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/handling.cfg",
+     "size": 64532,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/main.scm",
+     "size": 96997,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/peds.ide",
+     "size": 36369,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/script.img",
+     "size": 184320,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/settings(Copy).ini",
+     "size": 815,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/settings-bak.ini",
+     "size": 340,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/settings.ini",
+     "size": 450,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/svlog.txt",
+     "size": 447,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/tracks2.dat",
+     "size": 1,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/tracks4.dat",
+     "size": 1,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/vehicles.ide",
+     "size": 21093,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/plates/ru_font.ttf",
+     "size": 233076,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/plates/ua_font.ttf",
+     "size": 233176,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/Arial Bold.ttf",
+     "size": 352224,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/GTAWEAPON3.ttf",
+     "size": 295448,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/Geometria-Bold.ttf",
+     "size": 129796,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/Geometria-Medium.ttf",
+     "size": 131496,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/Montserrat Bold.ttf",
+     "size": 262608,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/Montserrat ExtraBold.ttf",
+     "size": 263176,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/arial-b.ttf",
+     "size": 199764,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/arial.ttf",
+     "size": 352224,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/arial1.ttf",
+     "size": 367112,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/arial_bold.ttf",
+     "size": 352224,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/flame_speed.ttf",
+     "size": 261732,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/georgia.ttf",
+     "size": 219712,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/gtaweap3.ttf",
+     "size": 104004,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/impact.ttf",
+     "size": 206784,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/palatino_linotype.ttf",
+     "size": 489884,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/panton-bold.otf",
+     "size": 148840,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/quartz_ms.ttf",
+     "size": 51032,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/sampaux3.ttf",
+     "size": 11544,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/sampaux3.ttfg",
+     "size": 11544,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/segoe_print.ttf",
+     "size": 172448,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/segoe_script.ttf",
+     "size": 620204,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/tahoma.ttf",
+     "size": 939280,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/webdings.ttf",
+     "size": 120560,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/wingding.ttf",
+     "size": 82180,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/MINFO.BIN",
+     "size": 41100,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/effects.fxp",
+     "size": 2056401,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass0_1.dff",
+     "size": 1596,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass0_2.dff",
+     "size": 1596,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass0_3.dff",
+     "size": 1600,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass0_4.dff",
+     "size": 1601,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass1_1.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass1_2.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass1_3.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass1_4.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass2_1.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass2_2.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass2_3.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass2_4.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass3_1.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass3_2.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass3_3.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass3_4.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/plant1.dff",
+     "size": 2072,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/plant1.txd",
+     "size": 42152,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/coll/peds.col",
+     "size": 21477,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/coll/vehicles.col",
+     "size": 1096,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/coll/weapons.col",
+     "size": 560,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/timecyc.dat",
+     "size": 35085,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/colorcycle.dat",
+     "size": 14351,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/SAMP.ipl",
+     "size": 2291,
+     "gpu": "all"
+    }
+   ]
+  }
+ ],
+ "lite": [
+  {
+   "name": "files.zip",
+   "url": "https://github.com/aruliazmi/eastside-client-release/releases/download/data-v10/files.zip",
+   "size": 1368449175,
+   "files": [
+    {
+     "path": "files/CINFO.BIN",
+     "size": 565180,
+     "gpu": "all"
+    },
+    {
+     "path": "files/GTASAsf10.b",
+     "size": 202752,
+     "gpu": "all"
+    },
+    {
+     "path": "files/gta_sa.set",
+     "size": 171,
+     "gpu": "all"
+    },
+    {
+     "path": "files/scache_small.txt",
+     "size": 1010,
+     "gpu": "all"
+    },
+    {
+     "path": "files/scache_small_low.txt",
+     "size": 943,
+     "gpu": "all"
+    },
+    {
+     "path": "files/stream.ini",
+     "size": 197,
+     "gpu": "all"
+    },
+    {
+     "path": "files/version.txt",
+     "size": 234,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass0_0.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass0_0m.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass0_1.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass0_1m.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass0_2.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass0_2m.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass0_3.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass0_3m.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass1_0.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass1_0m.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass1_1.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass1_1m.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass1_2.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass1_2m.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass1_3.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/grass/txgrass1_3m.bmp",
+     "size": 5174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/JapaneseFont.met",
+     "size": 45171,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/JapaneseFont.png",
+     "size": 187721,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/RussianFont.met",
+     "size": 4279,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/RussianFont.png",
+     "size": 38743,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/font1.bmp",
+     "size": 263224,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/font1m.bmp",
+     "size": 131180,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/font2.bmp",
+     "size": 263224,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/font2m.bmp",
+     "size": 131188,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/koreanfont.met",
+     "size": 28570,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/koreanfont.png",
+     "size": 139103,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/buttons/down.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/buttons/downa.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/buttons/left.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/buttons/lefta.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/buttons/right.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/buttons/righta.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/buttons/up.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/fonts/buttons/upa.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/hud/radardisc.bmp",
+     "size": 2112,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/hud/radardisca.bmp",
+     "size": 2166,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/hud/skipicon.bmp",
+     "size": 17462,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/hud/skipicona.bmp",
+     "size": 17462,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/arrow.bmp",
+     "size": 4212,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/arrowa.bmp",
+     "size": 4212,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/back2.bmp",
+     "size": 263220,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/back3.bmp",
+     "size": 263220,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/back4.bmp",
+     "size": 263220,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/back5.bmp",
+     "size": 263220,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/back6.bmp",
+     "size": 263220,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/back7.bmp",
+     "size": 262968,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/back8.bmp",
+     "size": 132148,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/crosshair.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/crosshaira.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/map.bmp",
+     "size": 263222,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/mouse.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/mousea.bmp",
+     "size": 2102,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_bounce.bmp",
+     "size": 8308,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_csr.bmp",
+     "size": 8308,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_kdst.bmp",
+     "size": 8312,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_kjah.bmp",
+     "size": 16956,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_krose.bmp",
+     "size": 8312,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_mastersounds.bmp",
+     "size": 8308,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_playback.bmp",
+     "size": 8308,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_radiox.bmp",
+     "size": 8308,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_rls.bmp",
+     "size": 8312,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_sfur.bmp",
+     "size": 8312,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_tplayer.bmp",
+     "size": 8304,
+     "gpu": "all"
+    },
+    {
+     "path": "files/textures/frontend/radio_wctr.bmp",
+     "size": 8304,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/SAMPCOL.img",
+     "size": 4253696,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene.img",
+     "size": 16029696,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3.img",
+     "size": 283521024,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int.img",
+     "size": 44836864,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/player.img",
+     "size": 16412672,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp.img",
+     "size": 66621440,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.dxt.dat",
+     "size": 185311596,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.dxt.tmb",
+     "size": 525340,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.dxt.toc",
+     "size": 49784,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.etc.dat",
+     "size": 185725552,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.etc.tmb",
+     "size": 575452,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.etc.toc",
+     "size": 49784,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.pvr.dat",
+     "size": 115205762,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.pvr.tmb",
+     "size": 794396,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.pvr.toc",
+     "size": 49784,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.txt",
+     "size": 792665,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta3/gta3.unc.tmb",
+     "size": 1457212,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/player/player.dxt.dat",
+     "size": 6569414,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/player/player.dxt.tmb",
+     "size": 6940,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/player/player.dxt.toc",
+     "size": 1580,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/player/player.pvr.dat",
+     "size": 6569414,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/player/player.pvr.tmb",
+     "size": 6940,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/player/player.pvr.toc",
+     "size": 1580,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/player/player.txt",
+     "size": 27810,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.dxt.dat",
+     "size": 48496978,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.dxt.tmb",
+     "size": 125994,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.dxt.toc",
+     "size": 10168,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.etc.dat",
+     "size": 48441188,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.etc.tmb",
+     "size": 141674,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.etc.toc",
+     "size": 10168,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.pvr.dat",
+     "size": 29595400,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.pvr.tmb",
+     "size": 188330,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.pvr.toc",
+     "size": 10168,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.txt",
+     "size": 159541,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/gta_int/gta_int.unc.tmb",
+     "size": 352202,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/playerhi/playerhi.pvr.dat",
+     "size": 27658902,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/playerhi/playerhi.pvr.tmb",
+     "size": 6940,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/playerhi/playerhi.pvr.toc",
+     "size": 1580,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/playerhi/playerhi.txt",
+     "size": 28087,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.dxt.dat",
+     "size": 7267946,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.dxt.tmb",
+     "size": 3940,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.dxt.toc",
+     "size": 792,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.etc.dat",
+     "size": 8712314,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.etc.tmb",
+     "size": 3940,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.etc.toc",
+     "size": 792,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.pvr.dat",
+     "size": 8712314,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.pvr.tmb",
+     "size": 3940,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.pvr.toc",
+     "size": 792,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.txt",
+     "size": 14502,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/mobile/mobile.unc.tmb",
+     "size": 3940,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.dxt.dat",
+     "size": 5731070,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.dxt.tmb",
+     "size": 19440,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.dxt.toc",
+     "size": 1628,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.etc.dat",
+     "size": 5482370,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.etc.tmb",
+     "size": 20784,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.etc.toc",
+     "size": 1628,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.pvr.dat",
+     "size": 3614492,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.pvr.tmb",
+     "size": 30608,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.pvr.toc",
+     "size": 1628,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.txt",
+     "size": 24626,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/cutscene/cutscene.unc.tmb",
+     "size": 56304,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.dxt.dat",
+     "size": 7799478,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.dxt.tmb",
+     "size": 860,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.dxt.toc",
+     "size": 176,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.etc.dat",
+     "size": 10822324,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.etc.tmb",
+     "size": 860,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.etc.toc",
+     "size": 176,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.pvr.dat",
+     "size": 10822324,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.pvr.tmb",
+     "size": 860,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.pvr.toc",
+     "size": 176,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.txt",
+     "size": 3342,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/menu/menu.unc.tmb",
+     "size": 860,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.360.dat",
+     "size": 7625578,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.360.tmb",
+     "size": 31028,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.360.toc",
+     "size": 2376,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.dxt.dat",
+     "size": 7625578,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.dxt.tmb",
+     "size": 31028,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.dxt.toc",
+     "size": 2376,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.etc.dat",
+     "size": 9422056,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.etc.tmb",
+     "size": 49460,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.etc.toc",
+     "size": 2376,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.pvr.dat",
+     "size": 7716880,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.pvr.tmb",
+     "size": 25204,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.pvr.toc",
+     "size": 2376,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.txt",
+     "size": 43193,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/txd/txd.unc.tmb",
+     "size": 59636,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.dxt.dat",
+     "size": 22144848,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.dxt.tmb",
+     "size": 21376,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.dxt.toc",
+     "size": 6176,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.etc.dat",
+     "size": 33279656,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.etc.tmb",
+     "size": 21376,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.etc.toc",
+     "size": 6176,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.pvr.dat",
+     "size": 13894248,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.pvr.tmb",
+     "size": 21376,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.pvr.toc",
+     "size": 6176,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.txt",
+     "size": 89582,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.unc.dat",
+     "size": 33150952,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.unc.tmb",
+     "size": 22528,
+     "gpu": "all"
+    },
+    {
+     "path": "files/texdb/samp/samp.unc.toc",
+     "size": 6156,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/360Default1280x720.cfg",
+     "size": 10898,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/360Default960x720.cfg",
+     "size": 10888,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/ShopUVs.dat",
+     "size": 30509,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/TouchDefaultPhone3x2.cfg",
+     "size": 10912,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/TouchDefaultPhoneWidescreen.cfg",
+     "size": 10924,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/TouchDefaultTablet4x3.cfg",
+     "size": 10926,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/TouchDefaultTabletWidescreen.cfg",
+     "size": 10923,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/animgrp.dat",
+     "size": 3096,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/ar_stats.dat",
+     "size": 3593,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/carcols.dat",
+     "size": 15361,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/cargrp.dat",
+     "size": 3963,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/carmods.dat",
+     "size": 9110,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/clothes.dat",
+     "size": 5317,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/colorcycle.dat",
+     "size": 14351,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/default.dat",
+     "size": 577,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/default.ide",
+     "size": 4679,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/fonts.dat",
+     "size": 3576,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/furnitur.dat",
+     "size": 16480,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/gridref.dat",
+     "size": 1498,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/gta.dat",
+     "size": 3776,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/handling.cfg",
+     "size": 64532,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/info.zon",
+     "size": 28139,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/map.zon",
+     "size": 436,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/melee.dat",
+     "size": 6306,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/object.dat",
+     "size": 126118,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/ped.dat",
+     "size": 1276,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/pedgrp.dat",
+     "size": 5792,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/peds.ide",
+     "size": 33401,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/pedstats.dat",
+     "size": 3604,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/plants.dat",
+     "size": 9887,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/popcycle.dat",
+     "size": 127108,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/procobj.dat",
+     "size": 10019,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/shopping.dat",
+     "size": 46875,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/statdisp.dat",
+     "size": 7292,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/surface.dat",
+     "size": 576,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/surfaud.dat",
+     "size": 6530,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/surfinfo.dat",
+     "size": 28106,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/timecyc.dat",
+     "size": 35085,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/txdcut.ide",
+     "size": 478,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/vehicles.ide",
+     "size": 21093,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/water.dat",
+     "size": 70099,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/water1.dat",
+     "size": 60063,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/weapon.dat",
+     "size": 11602,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/PedEvent.txt",
+     "size": 1298,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/Cop.ped",
+     "size": 4908,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/Fireman.ped",
+     "size": 4435,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/GangMbr.ped",
+     "size": 6194,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/Indoors.ped",
+     "size": 2809,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/MISSION.grp",
+     "size": 2758,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/RANDOM.grp",
+     "size": 4623,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/RANDOM.ped",
+     "size": 4142,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/RANDOM2.grp",
+     "size": 4623,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/R_Norm.ped",
+     "size": 6450,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/R_Tough.ped",
+     "size": 6378,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/R_Weak.ped",
+     "size": 6289,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/m_empty.ped",
+     "size": 982,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/m_norm.ped",
+     "size": 4142,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/m_plyr.ped",
+     "size": 2000,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/m_steal.ped",
+     "size": 3663,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/m_tough.ped",
+     "size": 3980,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/Decision/Allowed/m_weak.ped",
+     "size": 4062,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/script/mainV1.scm",
+     "size": 3169778,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/script/mainv1.scv",
+     "size": 57457,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/script/scriptv1.img",
+     "size": 561152,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/Audiozon.ipl",
+     "size": 10802,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/cull.ipl",
+     "size": 104318,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/occlu.ipl",
+     "size": 1012,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/occluLA.ipl",
+     "size": 35956,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/occluint.ipl",
+     "size": 2338,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/occlusf.ipl",
+     "size": 16114,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/occluveg.ipl",
+     "size": 17944,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/paths.ipl",
+     "size": 2658607,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/paths2.ipl",
+     "size": 2292241,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/paths3.ipl",
+     "size": 2428066,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/paths4.ipl",
+     "size": 253014,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/paths5.ipl",
+     "size": 457678,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/tunnels.ipl",
+     "size": 3230,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/txd.ide",
+     "size": 306,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAe.ide",
+     "size": 12249,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAe.ipl",
+     "size": 27328,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAe2.ide",
+     "size": 21907,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAe2.ipl",
+     "size": 33651,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAhills.ide",
+     "size": 10601,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAhills.ipl",
+     "size": 34506,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAn.ide",
+     "size": 11107,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAn.ipl",
+     "size": 14264,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAn2.ide",
+     "size": 9565,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAn2.ipl",
+     "size": 13185,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAs.ide",
+     "size": 12575,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAs.ipl",
+     "size": 22414,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAs2.ide",
+     "size": 12364,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAs2.ipl",
+     "size": 38441,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAw.ide",
+     "size": 9412,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAw.ipl",
+     "size": 15105,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAw2.ide",
+     "size": 11060,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAw2.ipl",
+     "size": 18232,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LAxref.ide",
+     "size": 10477,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LaWn.ide",
+     "size": 13092,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/LA/LaWn.ipl",
+     "size": 24330,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFSe.ide",
+     "size": 30227,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFSe.ipl",
+     "size": 53359,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFe.ide",
+     "size": 16224,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFe.ipl",
+     "size": 26707,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFn.ide",
+     "size": 11219,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFn.ipl",
+     "size": 26201,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFs.ide",
+     "size": 18948,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFs.ipl",
+     "size": 37969,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFw.ide",
+     "size": 16473,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFw.ipl",
+     "size": 29247,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/SF/SFxref.ide",
+     "size": 4631,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/generic/barriers.ide",
+     "size": 1437,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/generic/dynamic.ide",
+     "size": 4611,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/generic/dynamic2.ide",
+     "size": 10510,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/generic/multiobj.ide",
+     "size": 5020,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/generic/procobj.ide",
+     "size": 4755,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/generic/vegepart.ide",
+     "size": 8062,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAe.ide",
+     "size": 12249,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAe.ipl",
+     "size": 27328,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAe2.ide",
+     "size": 21907,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAe2.ipl",
+     "size": 33651,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAhills.ide",
+     "size": 10601,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAhills.ipl",
+     "size": 34506,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAn.ide",
+     "size": 11107,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAn.ipl",
+     "size": 14264,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAn2.ide",
+     "size": 9565,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAn2.ipl",
+     "size": 13185,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAs.ide",
+     "size": 12575,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAs.ipl",
+     "size": 22414,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAs2.ide",
+     "size": 12364,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAs2.ipl",
+     "size": 38441,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAw.ide",
+     "size": 9412,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAw.ipl",
+     "size": 15105,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAw2.ide",
+     "size": 11060,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAw2.ipl",
+     "size": 18232,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LAxref.ide",
+     "size": 10477,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LaWn.ide",
+     "size": 13092,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/la/LaWn.ipl",
+     "size": 24330,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/veh_mods/veh_mods.ide",
+     "size": 7323,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/vegas/VegasN.ide",
+     "size": 23715,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/vegas/VegasS.ide",
+     "size": 18656,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/vegas/VegasW.ide",
+     "size": 25456,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/vegas/vegasE.ide",
+     "size": 35542,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/vegas/vegasE.ipl",
+     "size": 61084,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/vegas/vegasN.ipl",
+     "size": 36651,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/vegas/vegasS.ipl",
+     "size": 30343,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/vegas/vegasW.ipl",
+     "size": 49867,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/vegas/vegaxref.ide",
+     "size": 5751,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/vegas/vegaxref.ipl",
+     "size": 3661,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/leveldes/leveldes.ide",
+     "size": 360,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/leveldes/leveldes.ipl",
+     "size": 165,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/leveldes/levelmap.ide",
+     "size": 3194,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/leveldes/levelmap.ipl",
+     "size": 4675,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/leveldes/levelxre.ide",
+     "size": 9897,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/leveldes/seabed.ide",
+     "size": 12039,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/leveldes/seabed.ipl",
+     "size": 23342,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_int1.ide",
+     "size": 2747,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_int1.ipl",
+     "size": 21074,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_int2.ide",
+     "size": 10941,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_int2.ipl",
+     "size": 1683,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_int3.ide",
+     "size": 3252,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_int3.ipl",
+     "size": 2091,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_int4.ide",
+     "size": 2323,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_int4.ipl",
+     "size": 1185,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_int5.ide",
+     "size": 4682,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_int5.ipl",
+     "size": 2988,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_intb.ide",
+     "size": 5459,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/gen_intb.ipl",
+     "size": 1626,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/int_LA.ide",
+     "size": 6004,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/int_LA.ipl",
+     "size": 1312,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/int_SF.ide",
+     "size": 1260,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/int_SF.ipl",
+     "size": 1334,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/int_cont.ide",
+     "size": 385,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/int_cont.ipl",
+     "size": 910,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/int_veg.ide",
+     "size": 4684,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/int_veg.ipl",
+     "size": 5299,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/propext.ide",
+     "size": 2340,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/props.ide",
+     "size": 26326,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/props2.ide",
+     "size": 21174,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/savehous.ide",
+     "size": 1724,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/savehous.ipl",
+     "size": 2959,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/stadint.ide",
+     "size": 2851,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/interior/stadint.ipl",
+     "size": 6299,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/countn2.ide",
+     "size": 35439,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/countn2.ipl",
+     "size": 41665,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/countryN.ide",
+     "size": 11308,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/countryN.ipl",
+     "size": 14407,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/countryS.ide",
+     "size": 18450,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/countryS.ipl",
+     "size": 33835,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/countryW.ide",
+     "size": 19704,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/countrye.ide",
+     "size": 34529,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/countrye.ipl",
+     "size": 49301,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/countryw.ipl",
+     "size": 35057,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/country/counxref.ide",
+     "size": 8494,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFSe.ide",
+     "size": 30227,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFSe.ipl",
+     "size": 53359,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFe.ide",
+     "size": 16224,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFe.ipl",
+     "size": 26707,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFn.ide",
+     "size": 11219,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFn.ipl",
+     "size": 26201,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFs.ide",
+     "size": 18948,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFs.ipl",
+     "size": 37969,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFw.ide",
+     "size": 16473,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFw.ipl",
+     "size": 29247,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/maps/sf/SFxref.ide",
+     "size": 4631,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/paths/ROADBLOX.DAT",
+     "size": 1304,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/paths/carrec.img",
+     "size": 2357248,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/paths/roadblox.dat",
+     "size": 1304,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/paths/tracks.dat",
+     "size": 25474,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/paths/tracks2.dat",
+     "size": 1892,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/paths/tracks3.dat",
+     "size": 8328,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/paths/tracks4.dat",
+     "size": 18347,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/PedEvent.txt",
+     "size": 1298,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/Cop.ped",
+     "size": 4908,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/Fireman.ped",
+     "size": 4435,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/GangMbr.ped",
+     "size": 6194,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/Indoors.ped",
+     "size": 2809,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/MISSION.grp",
+     "size": 2758,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/RANDOM.grp",
+     "size": 4623,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/RANDOM.ped",
+     "size": 4142,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/RANDOM2.grp",
+     "size": 4623,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/R_Norm.ped",
+     "size": 6450,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/R_Tough.ped",
+     "size": 6378,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/R_Weak.ped",
+     "size": 6289,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/m_empty.ped",
+     "size": 982,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/m_norm.ped",
+     "size": 4142,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/m_plyr.ped",
+     "size": 2000,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/m_steal.ped",
+     "size": 3663,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/m_tough.ped",
+     "size": 3980,
+     "gpu": "all"
+    },
+    {
+     "path": "files/data/decision/allowed/m_weak.ped",
+     "size": 4062,
+     "gpu": "all"
+    },
+    {
+     "path": "files/anim/anim.img",
+     "size": 10942464,
+     "gpu": "all"
+    },
+    {
+     "path": "files/anim/ped.ifp",
+     "size": 1433248,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/Geometria-Bold.ttf",
+     "size": 129796,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/Geometria-Medium.ttf",
+     "size": 131496,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/arial-b.ttf",
+     "size": 199764,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/arial.ttf",
+     "size": 367112,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/arial1.ttf",
+     "size": 367112,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/arial_bold.ttf",
+     "size": 352224,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/flame_speed.ttf",
+     "size": 261732,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/georgia.ttf",
+     "size": 219712,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/gtaweap3.ttf",
+     "size": 104004,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/impact.ttf",
+     "size": 206784,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/palatino_linotype.ttf",
+     "size": 489884,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/panton-bold.otf",
+     "size": 148840,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/quartz_ms.ttf",
+     "size": 51032,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/sampaux3.ttf",
+     "size": 11544,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/sampaux3.ttfg",
+     "size": 11544,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/segoe_print.ttf",
+     "size": 172448,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/segoe_script.ttf",
+     "size": 620204,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/tahoma.ttf",
+     "size": 939280,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/webdings.ttf",
+     "size": 120560,
+     "gpu": "all"
+    },
+    {
+     "path": "files/fonts/wingding.ttf",
+     "size": 82180,
+     "gpu": "all"
+    },
+    {
+     "path": "files/text/american.alp",
+     "size": 149161,
+     "gpu": "all"
+    },
+    {
+     "path": "files/text/american.gxt",
+     "size": 1339460,
+     "gpu": "all"
+    },
+    {
+     "path": "files/text/french.alp",
+     "size": 149071,
+     "gpu": "all"
+    },
+    {
+     "path": "files/text/german.alp",
+     "size": 149071,
+     "gpu": "all"
+    },
+    {
+     "path": "files/text/italian.alp",
+     "size": 149071,
+     "gpu": "all"
+    },
+    {
+     "path": "files/text/japanese.alp",
+     "size": 147587,
+     "gpu": "all"
+    },
+    {
+     "path": "files/text/russian.alp",
+     "size": 147587,
+     "gpu": "all"
+    },
+    {
+     "path": "files/text/spanish.alp",
+     "size": 149071,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/FEET.osw",
+     "size": 138118,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/FEET.osw.idx",
+     "size": 1220,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/GENRL.osw",
+     "size": 11808080,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/GENRL.osw.idx",
+     "size": 21316,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/PAIN_A.osw",
+     "size": 3247335,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/PAIN_A.osw.idx",
+     "size": 12836,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SCRIPT.osw",
+     "size": 99239609,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SCRIPT.osw.idx",
+     "size": 219236,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SPC_EA.osw",
+     "size": 40734626,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SPC_EA.osw.idx",
+     "size": 116644,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SPC_FA.osw",
+     "size": 35259227,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SPC_FA.osw.idx",
+     "size": 87716,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SPC_GA.osw",
+     "size": 358311715,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SPC_GA.osw.idx",
+     "size": 999492,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SPC_NA.osw",
+     "size": 139343191,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SPC_NA.osw.idx",
+     "size": 394340,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SPC_PA.osw",
+     "size": 45319767,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/SFX/SPC_PA.osw.idx",
+     "size": 131460,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/STREAMS/AMBIENCE.osw",
+     "size": 22719112,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/STREAMS/AMBIENCE.osw.idx",
+     "size": 924,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/CONFIG/AudioEventHistory.txt",
+     "size": 114056,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/CONFIG/BankLkup.dat",
+     "size": 8520,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/CONFIG/BankSlot.dat",
+     "size": 216902,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/CONFIG/EventVol.dat",
+     "size": 45402,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/CONFIG/PakFiles.dat",
+     "size": 468,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/CONFIG/SOUNDINF.DAT",
+     "size": 746760,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/CONFIG/StrmPaks.dat",
+     "size": 272,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/CONFIG/TRKHEAD.DAT",
+     "size": 15506696,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/CONFIG/TrakLkup.dat",
+     "size": 23064,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/config/AudioEventHistory.txt",
+     "size": 114056,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/config/BankLkup.dat",
+     "size": 8520,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/config/BankSlot.dat",
+     "size": 216902,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/config/EventVol.dat",
+     "size": 45402,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/config/PakFiles.dat",
+     "size": 468,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/config/SOUNDINF.DAT",
+     "size": 746760,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/config/StrmPaks.dat",
+     "size": 272,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/config/TRKHEAD.DAT",
+     "size": 15506696,
+     "gpu": "all"
+    },
+    {
+     "path": "files/audio/config/TrakLkup.dat",
+     "size": 23064,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/SAMP.ide",
+     "size": 89473,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/TIMECYC.DAT",
+     "size": 35085,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/WEAPON.dat",
+     "size": 11585,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/favorites.json",
+     "size": 73,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/gta.dat",
+     "size": 3789,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/handling.cfg",
+     "size": 64532,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/main.scm",
+     "size": 96997,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/peds.ide",
+     "size": 36369,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/script.img",
+     "size": 184320,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/settings(Copy).ini",
+     "size": 815,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/settings-bak.ini",
+     "size": 340,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/settings.ini",
+     "size": 450,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/svlog.txt",
+     "size": 447,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/tracks2.dat",
+     "size": 1,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/tracks4.dat",
+     "size": 1,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/vehicles.ide",
+     "size": 21093,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/plates/ru_font.ttf",
+     "size": 233076,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/plates/ua_font.ttf",
+     "size": 233176,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/Arial Bold.ttf",
+     "size": 352224,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/GTAWEAPON3.ttf",
+     "size": 295448,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/Geometria-Bold.ttf",
+     "size": 129796,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/Geometria-Medium.ttf",
+     "size": 131496,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/Montserrat Bold.ttf",
+     "size": 262608,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/Montserrat ExtraBold.ttf",
+     "size": 263176,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/arial-b.ttf",
+     "size": 199764,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/arial.ttf",
+     "size": 352224,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/arial1.ttf",
+     "size": 367112,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/arial_bold.ttf",
+     "size": 352224,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/flame_speed.ttf",
+     "size": 261732,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/georgia.ttf",
+     "size": 219712,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/gtaweap3.ttf",
+     "size": 104004,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/impact.ttf",
+     "size": 206784,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/palatino_linotype.ttf",
+     "size": 489884,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/panton-bold.otf",
+     "size": 148840,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/quartz_ms.ttf",
+     "size": 51032,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/sampaux3.ttf",
+     "size": 11544,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/sampaux3.ttfg",
+     "size": 11544,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/segoe_print.ttf",
+     "size": 172448,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/segoe_script.ttf",
+     "size": 620204,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/tahoma.ttf",
+     "size": 939280,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/webdings.ttf",
+     "size": 120560,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/fonts/wingding.ttf",
+     "size": 82180,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/MINFO.BIN",
+     "size": 41100,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/effects.fxp",
+     "size": 2056401,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass0_1.dff",
+     "size": 1596,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass0_2.dff",
+     "size": 1596,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass0_3.dff",
+     "size": 1600,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass0_4.dff",
+     "size": 1601,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass1_1.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass1_2.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass1_3.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass1_4.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass2_1.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass2_2.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass2_3.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass2_4.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass3_1.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass3_2.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass3_3.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/grass3_4.dff",
+     "size": 1981,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/plant1.dff",
+     "size": 2072,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/grass/plant1.txd",
+     "size": 42152,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/coll/peds.col",
+     "size": 21477,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/coll/vehicles.col",
+     "size": 1096,
+     "gpu": "all"
+    },
+    {
+     "path": "files/models/coll/weapons.col",
+     "size": 560,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/timecyc.dat",
+     "size": 35085,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/colorcycle.dat",
+     "size": 14351,
+     "gpu": "all"
+    },
+    {
+     "path": "files/SAMP/SAMP.ipl",
+     "size": 2291,
+     "gpu": "all"
+    }
+   ]
+  }
+ ]
+}
